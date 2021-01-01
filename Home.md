@@ -15,7 +15,7 @@ To install packages, you need to open command line in _/CC-PROJECT-2_ folder and
 To run app, type&run `npm run start:dev` in console in the same directory as in installation step. Instead of typing it manually in console you can also run it from **NPM SCRIPTS** - left bottom corner in VSC.
 
 ## PULL REQUESTS
-Don't commit to dev or main branches. Create an individual branch for every bug/feature.
+Don't commit to develop or main branches. Create an individual branch for every bug/feature.
 Follow that naming convention:
 > \<type of issue>/<#number of issue>\<name referring to issue title>
 
@@ -25,10 +25,10 @@ Here is an example:
 
 `feature/#12-fetch-function`
 
-Create branch from up-to-date dev branch. This can save you from merge conflicts.
+Create branch from up-to-date develop branch. This can save you from merge conflicts.
 If your solution is ready, do a merge from dev and resolve eventual conflicts. Remember also to format your code. After that push your branch to remote and create a pull request. In every PR should be 2 reviewers, where the second one should be a techlead.
 
-In the description write ‘closes <#number of issue>’ (in above case it would be ‘closes #12’) – this will automate moving that issue between columns in the project board.
+In the description write `closes <#number of issue>` (in above case it would be ‘closes #12’) – this will automate moving that issue between columns in the project board.
 
 If there is some very small, easy issue where creating new branch would last longer than writing solution, you can do it with some bigger issue, but at least make a separate commit for this. Also include it in PR description.
 
