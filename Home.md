@@ -37,3 +37,6 @@ Instead of writing it in the description you can also use these keywords in the 
 ## STYLING
 Don’t style by tags or ID, use classes instead. Would be great to keep [BEM](http://getbem.com/) naming convention.
 
+Create separate file (e.g. _'_button.scss'_) in _styles_ folder for every component and import it to App.scss.
+In /styles/base/_variable.scss should be all variables which are used more than once.
+
