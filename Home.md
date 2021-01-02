@@ -34,6 +34,9 @@ If there is some very small, easy issue where creating new branch would last lon
 
 Instead of writing it in the description you can also use these keywords in the commit message. Click [here](https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) for more info.
 
+## COMPONENTS
+Every reusable component should be in separate file in _src/app/components_ location.
+
 ## STYLING
 Don’t style by tags or ID, use classes instead. Would be great to keep [BEM](http://getbem.com/) naming convention.
 
