@@ -40,7 +40,7 @@ Every reusable component should be in separate file (**PascalCase**) in _src/app
 ## STYLING
 Don’t style by tags or ID, use classes instead. Would be great to keep [BEM](http://getbem.com/) naming convention.
 
-Create separate file (e.g. _'_button.scss'_ - **camelCase**) in _styles_ folder for every component and import it to the _App.scss_ file.
+Create separate file (e.g. _'_button.scss'_ - **camelCase**) in _/styles/components_ folder for every component and import it to the _components.scss_ file.
 
 In _/styles/base/_variable.scss_ should be all variables which are used more than once.
 
