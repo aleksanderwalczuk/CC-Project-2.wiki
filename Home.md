@@ -35,12 +35,12 @@ If there is some very small, easy issue where creating new branch would last lon
 Instead of writing it in the description you can also use these keywords in the commit message. Click [here](https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) for more info.
 
 ## COMPONENTS
-Every reusable component should be in separate file in _src/app/components_ location.
+Every reusable component should be in separate file (**PascalCase**) in _src/app/components_ location.
 
 ## STYLING
 Don’t style by tags or ID, use classes instead. Would be great to keep [BEM](http://getbem.com/) naming convention.
 
-Create separate file (e.g. _'_button.scss'_) in _styles_ folder for every component and import it to the _App.scss_ file.
+Create separate file (e.g. _'_button.scss'_ - **camelCase**) in _styles_ folder for every component and import it to the _App.scss_ file.
 
 In _/styles/base/_variable.scss_ should be all variables which are used more than once.
 
