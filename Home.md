@@ -44,3 +44,6 @@ Create separate file (e.g. _'_button.scss'_ - **camelCase**) in _/styles/compone
 
 In _/styles/base/_variable.scss_ should be all variables which are used more than once.
 
+## OTHER STUFF
+Use `// TODO:` and `// FIXME:` to mark places which will need our attention, improvement or implementation if something can't be fixed right away.
+
