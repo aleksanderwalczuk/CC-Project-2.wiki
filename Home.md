@@ -47,3 +47,4 @@ In _/styles/base/_variable.scss_ should be all variables which are used more tha
 ## OTHER STUFF
 Use `// TODO:` and `// FIXME:` to mark places which will need our attention, improvement or implementation if something can't be fixed right away.
 
+[Here](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight) is quite nice extension to highlight TODOs.
